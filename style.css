@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light dark;
+  --bg: #e3dbc8;
+  --text: #3a3632;
+  --link: #2f3b8a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1e;
+    --text: #d6d3cd;
+    --link: #93a6f0;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 1rem 1rem;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+pre {
+  max-width: 80ch;
+  margin: 0 auto;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  tab-size: 2;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--text);
+}
+

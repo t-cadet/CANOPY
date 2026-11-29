@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CANOPY: Elements of a Plain-Text Aesthetic</title>
+<link rel="stylesheet" href="style.css">
+<pre><a href="index.html">CANOPY</a>
+<hr/>
+Title
+
+  Elements of a Plain-Text Aesthetic
+
+Abstract
+
+  This document describes the elements used to achieve a satisfying plain-text, RFC-inspired aesthetic on this blog.
+
+Metadata
+
+  Date: 2026.11.29
+  Tags: #misc
+
+<hr/>
+Table of Contents
+
+  <a id="bs1" href="#s1">1</a>.  INTRODUCTION
+
+  <a id="bs2" href="#s2">2</a>.  STRUCTURAL ELEMENTS
+
+    2.1.  HTML Header
+    2.2.  Blocks
+    2.3.  Title
+    2.4.  Abstract
+    2.5.  Metadata
+    2.6.  Table of Contents
+    2.7.  Contents
+    2.8.  Sections
+    2.9.  References
+    2.10. Dividers
+    2.11. End
+
+  <a id="bs3" href="#s3">3</a>.  STYLISTIC ELEMENTS
+
+    3.1.  Bullet Points and Lists
+    3.2.  Code
+    3.3.  Dates
+    3.4.  Dividers
+    3.5.  Emphasis
+    3.6.  Figure Captions
+    3.7.  Images and Videos
+    3.8.  Links
+    3.9.  Notes
+    3.10. Paragraphs
+    3.11. Placeholders
+    3.12. Quotes
+    3.13. Tables
+    3.14. Tags
+    3.15. Todos
+    3.16. Underlining
+
+<hr/>
+Contents
+
+<a id="s1" href="#bs1">1</a>.  INTRODUCTION
+
+  The reasons for using this RFC-inspired aesthetic boil down to simplicity, both in maintaining the blog and in writing entries. As a bonus, the aesthetic has a quaint elegance that I enjoy, and it provides a nice counterpoint to the ongoing slopification.
+
+  The following sections introduce both the structural and stylistic elements. This document itself is a living example of how they all fit together.
+
+<hr/>
+<a id="s2" href="#bs2">2</a>.  STRUCTURAL ELEMENTS
+
+2.1.  HTML Header
+
+  Entries all start with a common HTML boilerplate. The title tag must be modified to match the following pattern: &lt;title&gt;CANOPY: {{ENTRY_TITLE}}&lt;/title&gt;. The rest of the header, including the CANOPY text inside the pre tag and the hr tag should remain as is.
+
+2.2.  Blocks
+
+  Below the HTML Header come a number of top-level blocks, whose complete list can be found in the 'Table of Contents'. Each block starts with a blank line, followed by a plain-text title, another blank line, and then the block's content whose first line is indented by 2 spaces. Refer to the 'Metadata' or 'Title' block for examples.
+
+  The following sections describe all blocks in order. Refer to the corresponding blocks in this document for examples.
+
+2.3.  Title
+
+  The 'Title' block contains the title of the current blog entry in Title Case, that is to say with important words capitalized.
+
+2.4.  Abstract
+
+  The 'Abstract' block, if present, provides a summary of the blog entry's content.
+
+2.5.  Metadata
+
+  The 'Metadata' block contains a list of '{{KEY}}: {{VALUES}}' fields, each indented by 2 spaces. Examples include the 'Date' on which the entry was created and its associated 'Tags'.
+
+2.6.  Table of Contents
+
+  The 'Table of Contents' block, if present, provides a table of contents for the blog entry. It follows the RFC style, albeit with a 2-space indentation. If the table contains subsections, then top-level section titles may be written in all CAPS.
+
+2.7.  Contents
+
+  The 'Contents' block contains the content of the blog entry, usually divided into several numbered and titled sections.
+
+2.8.  Sections
+
+  The 'Contents' block is usually divided into several sections, numbered with Hindu-Arabic numerals, followed by *2* spaces and then a section title in Title Case. Sections may also contain subsections, which broadly follow the same RFC-inspired conventions as the sections themselves. See this document's 'Contents' block for an example. If there are subsections, top-level section titles can be written in all CAPS.
+
+2.9.  References
+
+  The 'References' block comes after the 'Contents' block, and lists references in the following format: [{{REFERENCE_NUMBER}}] {{AUTHOR_1, AUTHOR_2, ...}}, "{{RESOURCE_TITLE}}", {{JOURNAL}}, {{DATE}}. See the dummy 'References' block at the end of this document for an example.
+
+2.10. Dividers
+
+  The hr tag can be used as a divider to structure an entry:
+    * between 'Metadata' and 'Table of Contents'
+    * between 'Table of Contents' and 'Contents'
+    * between each top-level section when subsections are present
+    * between 'Contents' and 'References'
+    * and between 'References' and 'End'.
+
+2.11. End
+
+  The 'End' block marks the end of an entry. It is empty.
+
+<hr/>
+<a id="s3" href="#bs3">3</a>.  STYLISTIC ELEMENTS
+
+3.1.  Bullet Points and Lists
+
+  * My bullet point
+  * Another bullet point
+    - Second-level bullet
+
+  (1) My numbered point
+  (2) Another numbered point
+      (a) Second-level point
+
+  Buy (1) water, (2) flour, and (3) olive oil.
+
+3.2.  Code
+
+  (Fig. 1) Inline code.
+
+    `int x = 3;`
+
+  (Fig. 2) Code block.
+
+    int main() {
+      return 0;
+    }
+
+  (Fig. 3) Markdown-style code block.
+
+    ```c
+    int main() {
+      return 0;
+    }
+    ```
+
+  (Fig. 4) HTML code block.
+
+    <code>int main() {
+      return 0;
+    }</code>
+
+3.3.  Dates
+
+  YYYY.MM.DD
+  2026.11.29
+
+3.4.  Dividers
+
+  ***
+
+3.5.  Emphasis
+
+  *important phrase*
+
+3.6.  Figure Captions
+
+  (Fig. 5) My Great Picture.
+  {{BLANK_LINE}}
+
+3.7   Images and Videos
+
+  Use HTML.
+
+(Fig. 6) Rendering Demo.
+
+<img width="384" height="216" src="https://raw.githubusercontent.com/t-cadet/xcb-software-renderer/refs/heads/main/resources/demo.png" alt="demo">
+
+(Fig. 7) Casey Muratori on Getters, Setters & Private.
+
+<iframe width="384" height="216" src="https://www.youtube.com/embed/uHSLHvWFkto?start=4384&amp;end=4581" title="Handmade Hero Day 177 - Automatic Performance Counters" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+
+3.8.  Links
+
+  <a href="index.html">Home</a>
+
+  Footnote: [<a id="br1" href="#r1">1</a>]
+
+  Internal links use IDs such as s{{SECTION_NUMBER}}, bs{{SECTION_NUMBER}} or r{{REFERENCE_NUMBER}}, br{{REFERENCE_NUMBER}}, where 's' stands for section, 'r' for reference, and 'b' for backward.
+
+3.9.  Notes
+
+  (Note) My note.
+
+3.10. Paragraphs
+
+  Paragraphs start with 2 spaces.
+
+3.11. Placeholders
+
+  {{MY_PLACEHOLDER}}
+  (Todo) Look into CLI args syntax.
+
+3.12. Quotes
+
+  'My Literal'
+
+  "My short quote"
+
+  """My
+  block
+  quote"""
+
+3.13. Tables
+
+  Name      Type     Default
+  --------  -------  -------
+  width     number   80
+  theme     string   auto
+
+  Beware of text wrapping on phones. Try using CSS or an HTML table if issues arise.
+
+3.14. Tags
+
+  #misc #programming
+  #linux
+
+3.15. Todos
+
+  (Todo) My todo text.
+
+3.16. Underlining
+
+  My underlined text
+  ``````````````````
+
+<hr/>
+References
+
+[<a id="r1" href="#br1">1</a>]  Cerf, V., and R. Kahn, "A Protocol for Packet Network Intercommunication", IEEE Transactions on Communications, Vol. COM-22, No. 5, pp. 637-648, May 1974.
+
+[2]  Postel, J. (ed.), "Internet Protocol - DARPA Internet Program Protocol Specification", RFC 791, USC/Information Sciences Institute, September 1981.
+
+<hr/>
+End
+</pre>
+
